@@ -90,7 +90,6 @@ I'm a Computer Science student focused on becoming a strong software engineer. I
 - **Pushed code** · [Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26](https://github.com/Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26/commits/main) — 1 commit(s)
 - **Pushed code** · [Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26](https://github.com/Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26/commits/main) — 1 commit(s)
 - **Starred** · [Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26](https://github.com/Mmmaihdnsc/RA2511003050153_APP_Project_Nov_26) — Added a star to this repository
-- **Issue closed** · [Kannan-Ramasami/app](https://github.com/Kannan-Ramasami/app/issues/1) — 🌚
 <!--END_SECTION:activity-->
 
 <div align="center">
