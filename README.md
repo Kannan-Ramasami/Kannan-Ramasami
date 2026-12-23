@@ -86,6 +86,7 @@ I'm a Computer Science student focused on becoming a strong software engineer. I
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- **Starred** · [emilkowalski/skills](https://github.com/emilkowalski/skills) — Added a star to this repository
 - **Starred** · [openathleteorg/openathlete](https://github.com/openathleteorg/openathlete) — Added a star to this repository
 <!--END_SECTION:activity-->
 
